@@ -1,0 +1,10 @@
+{
+  "name": "prime_number_checker_module",
+  "version": "1.0.0",
+  "description": "This package provides a function to check if a number is a prime number.",
+  "keywords": ["checker", "prime", "number", "math"],
+  "license": "ISC",
+  "author": "Natalia Cojuhari",
+  "type": "commonjs",
+  "main": "index.js"
+}
